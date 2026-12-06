@@ -375,9 +375,9 @@ h1{
     border: none;
     cursor: pointer;
 }
-
-:root {
-    --bulma-skeleton-background: #fff;
+.filtre.actif {
+    background-color: black;
+    color: rgb(0, 0, 0);
 }
 
 @media (max-width: 480px) {

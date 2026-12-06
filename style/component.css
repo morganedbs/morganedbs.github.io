@@ -49,6 +49,7 @@ h1{
 .title.is-1 {
     color: #BE3C2F;
     font-size: 4em;
+    margin-top : 25px;
 
 }
 
@@ -380,12 +381,6 @@ h1{
     color: #ffffff;
 }
 
-.projets-titre {
-    font-family: 'Mynerve', cursive;
-    font-weight: 400;
-    font-size: 5rem;
-    color: #922920;
-}
 
 @media (max-width: 480px) {
     .cards {

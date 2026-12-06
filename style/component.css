@@ -318,7 +318,7 @@ h1{
     font-size: 1.5rem;
     color: #000;
     cursor: pointer;
-    margin: 0 1rem;     /* nouvelle ligne */
+    margin: 0 1rem;     
 }
 
 .bouton-voir-plus:hover {
@@ -363,6 +363,21 @@ h1{
 
 .card-projet {
     cursor: pointer;
+}
+
+.filtre {
+    background-color: #922920;
+    color: #fff;
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    padding: 0.5rem 0.8rem;
+    margin: 0 0.4rem;
+    border: none;
+    cursor: pointer;
+}
+
+:root {
+    --bulma-skeleton-background: #fff;
 }
 
 @media (max-width: 480px) {

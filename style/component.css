@@ -200,4 +200,173 @@ h1{
 
 }
 
+/* ---------- Projets ---------- */
 
+
+.projets-titre {
+    font-family: 'Mynerve', cursive;
+    font-weight: 400;
+    font-size: 5rem;
+    color: #000;
+}
+
+/* boutons de tri */
+.filtres {
+    text-align: center;
+    margin: 2rem 0 3rem;
+}
+
+.filtre {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    padding: 0.5rem 0.8rem;
+    margin: 0 0.4rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* bouton du filtre choisi */
+.filtre.actif {
+    background-color: #b8b8b8;
+    color: #000;
+}
+
+/* grille de 3 colonnes */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* card individuelle */
+.card-projet {
+    display: block;
+    position: relative;
+    text-decoration: none;
+}
+
+.card-projet__visuel {
+    position: relative;
+    transition: filter 0.3s;
+    /*transition douce assombrissement*/
+}
+
+.card-projet__fond {
+    display: block;
+    width: 100%;
+}
+
+/* texte caché, qui apparaît au survol */
+.card-projet__texte {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 2rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.card-projet__nom {
+    font-family: 'Mynerve', cursive;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.card-projet__bouton {
+    border: 2px solid #fff;
+    border-radius: 20px;
+    padding: 0.3rem 1rem;
+    font-family: 'Lora', serif;
+    font-size: 0.9rem;
+}
+
+/* au survol : on assombrit l'image et on montre le texte */
+.card-projet:hover .card-projet__visuel,
+.card-projet:focus .card-projet__visuel {
+    filter: brightness(0.35);
+}
+
+.card-projet:hover .card-projet__texte,
+.card-projet:focus .card-projet__texte {
+    opacity: 1;
+}
+
+/* bouton "Voir plus" */
+.voir-plus {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.bouton-voir-plus {
+    background: none;
+    border: none;
+    font-family: 'Mynerve', cursive;
+    font-size: 1.5rem;
+    color: #000;
+    cursor: pointer;
+    margin: 0 1rem;     /* nouvelle ligne */
+}
+
+.bouton-voir-plus:hover {
+    text-decoration: underline;
+}
+
+/* petits écrans : 2 colonnes, et le texte toujours visible (pas de survol sur téléphone) */
+@media (max-width: 768px) {
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .projets-titre {
+        font-size: 3rem;
+    }
+
+    .card-projet__visuel {
+        filter: brightness(0.5);
+    }
+
+    .card-projet__texte {
+        opacity: 1;
+    }
+}
+
+
+/* Affichage des cartes filtrées ou masquées */
+.card-projet[hidden],
+.bouton-voir-plus[hidden] {
+    display: none !important;
+}
+
+.card-projet__visuel {
+    overflow: hidden;
+    aspect-ratio: 5 / 4;
+}
+
+.card-projet__fond {
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-projet {
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}

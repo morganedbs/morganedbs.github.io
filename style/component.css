@@ -380,6 +380,13 @@ h1{
     color: #ffffff;
 }
 
+.projets-titre {
+    font-family: 'Mynerve', cursive;
+    font-weight: 400;
+    font-size: 5rem;
+    color: #922920;
+}
+
 @media (max-width: 480px) {
     .cards {
         grid-template-columns: 1fr;

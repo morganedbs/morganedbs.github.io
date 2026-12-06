@@ -376,8 +376,8 @@ h1{
     cursor: pointer;
 }
 .filtre.actif {
-    background-color: black;
-    color: rgb(0, 0, 0);
+    background-color: #000;
+    color: #ffffff;
 }
 
 @media (max-width: 480px) {

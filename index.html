@@ -1,659 +1,438 @@
 <!DOCTYPE html>
-
 <html lang="fr">
 
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Portfolio de Morgane Dubois</title>
+    <title>Morgane Dubois – Portfolio webdesign UX/UI</title>
+    <meta name="description"
+        content="Portfolio de Morgane Dubois, étudiante en BUT MMI à Lannion, en recherche de stage en webdesign et UX/UI ou en communication." />
+    <link rel="icon" href="./style/assets/ui/logo-perso.svg" type="image/svg+xml" />
     <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
         referrerpolicy="no-referrer" rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bulma-carousel@4.0.4/dist/css/bulma-carousel.min.css" rel="stylesheet" />
-    <link href="./style/component.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&amp;family=Mynerve&amp;display=swap"
-        rel="stylesheet" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&amp;family=Nunito:ital,wght@0,200..1000;1,200..1000&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Homemade+Apple&family=Instrument+Serif&display=swap"
         rel="stylesheet" />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&amp;family=Permanent+Marker&amp;display=swap"
-        rel="stylesheet" />
+    <link href="./style/component.css" rel="stylesheet" />
 </head>
 
 <body>
     <!-- NAV -->
-    <nav aria-label="main navigation" class="navbar px-6 mb-4 pt-5 pb-3 is-fixed-top" role="navigation">
+    <nav aria-label="main navigation" class="navbar px-6 pt-3 pb-3 is-fixed-top" role="navigation">
         <div class="navbar-brand">
-            <figure class="image is-64x64 mr-6">
-                <a href="#"><img alt="Logo de Morgane Dubois" src="./style/assets/ui/logo-perso.svg" /></a>
-            </figure>
+            <a class="navbar-item logo" href="#" aria-label="Retour en haut"><img alt="Logo de Morgane Dubois"
+                    src="./style/assets/ui/logo-perso.svg" style="max-height:3.5rem" /></a>
+            <a role="button" class="navbar-burger" aria-label="Menu" aria-expanded="false" data-target="navbar_main">
+                <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span
+                    aria-hidden="true"></span>
+            </a>
         </div>
         <div class="navbar-menu" id="navbar_main">
             <div class="navbar-start">
-                <a class="navbar-item" href="#bio">
-                    À propos de moi
-                </a>
-                <a class="navbar-item" href="#formations">
-                    Formations
-                </a>
-                <a class="navbar-item" href="#projets">
-                    Projets
-                </a>
-                <a class="navbar-item" href="#competences">
-                    Compétences
-                </a>
+                <a class="navbar-item" href="#bio">À propos de moi</a>
+                <a class="navbar-item" href="#formations">Formations</a>
+                <a class="navbar-item" href="#projets">Projets</a>
+                <a class="navbar-item" href="#competences">Compétences</a>
             </div>
             <div class="navbar-end">
-                <div class="navbar-item">
-                    <div class="buttons">
-                        <a class="button is-rounded" href="./media/images/CV_vf.pdf" target="_blank">
-                            <strong>Mon CV</strong>
-                            <span class="icon">
-                                <i class="fas fa-download"></i>
-                            </span>
-                        </a>
-                        <a class="button is-rounded" href="#footer">
-                            <strong>Me Contacter</strong>
-                            <span class="icon">
-                                <i class="fas fa-paper-plane"></i>
-                            </span>
-                        </a>
-                    </div>
+                <div class="navbar-item is-flex" style="gap:.6rem">
+                    <a class="btn btn-contour" href="./media/images/CV_vf.pdf" target="_blank">Mon CV <span
+                            class="icon"><i class="fas fa-download"></i></span></a>
+                    <a class="btn btn-plein" href="#footer">Me contacter <span class="icon"><i
+                                class="fas fa-paper-plane"></i></span></a>
                 </div>
             </div>
         </div>
     </nav>
-    <!-- Hero -->
-    <header class="hero" role="banner">
-        <div class="hero-body mt-6">
-            <div class="columns is-centered">
-                <div
-                    class="column is-one-third is-centered has-text-center is-flex is-flex-direction-column is-justify-content-center is-align-items-center">
-                    <h1 class="title is-1" id="title_portfolio">Portfolio</h1>
-                    <h2 class="subtitle is-3 mb-0 mt-3" id="prenom">Morgane Dubois</h2>
-                    <div class="buttons mt-6">
-                        <a class="button is-rounded is-outlined is-flex" href="#projets">
-                            <strong>Voir mes projets</strong>
-                        </a>
-                    </div>
+
+    <!-- HERO -->
+    <header class="hero-grille carreaux" role="banner">
+        <div class="container hero-contenu">
+            <div class="hero-texte">
+                <p class="script hero-accroche">étudiante en MMI, en recherche de stage</p>
+                <h1 class="hero-nom">Morgane<br />Dubois</h1>
+                <p class="hero-sous">Webdesign, UX/UI et communication visuelle, depuis Lannion.</p>
+                <div class="buttons">
+                    <a class="btn btn-plein" href="#projets">Voir mes projets</a>
+                    <a class="btn btn-contour" href="#footer">Me contacter</a>
                 </div>
-                <div class="column is-one-third is-centered">
-                    <figure class="image">
-                        <img alt="Illustration de Morgane Dubois sur une page de papier"
-                            src="./media/images/dessin_moi_large.png" />
-                    </figure>
-                </div>
+            </div>
+            <div class="hero-collage">
+                <span class="scotch" aria-hidden="true"></span>
+                <img class="collage-papier" src="./media/images/dessin_moi_large.png"
+                    alt="Illustration de Morgane Dubois sur une page de papier" />
+            <!--<div class="pastille-stage" aria-hidden="true">stage design UX/UI ou communication<br />dès avril 2027</div> /> -->
+                <!-- Quand tes stickers seront prêts, ajoute-les ici :
+                <img class="sticker" style="top:-20px;left:-30px;transform:rotate(-12deg)" src="./media/stickers/cafe.png" alt="" width="100" height="100" /> -->
             </div>
         </div>
     </header>
-    <!-- About me -->
-    <div class="container pb-6" id="bio" role="region">
-        <div class="fixed-grid has-2-cols">
-            <div class="grid">
-                <div class="cell mt-6 pt-4">
-                    <img alt="Plusieurs polaroids de Morgane Dubois" src="./media/images/photos_aboutme.png" />
-                </div>
-                <div class="cell ml-6 pt-5">
-                    <h1 class="title is-1 has-text-right mb-6 mt-6">À propos de moi</h1>
-                    <p>Moi c’est <b>Morgane</b>, une petite Normande adoptée par la Bretagne.<br /> <br />
-                        Amatrice de scrapbooking et testeuse de coffee shop, je suis tombée amoureuse de la ville de
-                        Rennes dans laquelle j’ai réalisé une <b>licence d’Arts Plastiques</b>. <br />
-                        Entre pratique artistique et cours d'histoire de l’art, j’ai découvert le code et le webdesign :
-                        enfin des <b>domaines qui allient l’esthétique à l’utile.</b> <br />
-                        Adieu les beaux cafés et bonjour la pluie, je débarque à Lannion ! <br /> <br />
 
-                        Mon carnet de scrapbooking accueille un nouveau chapitre de ma vie : j’intègre le <b>BUT Métiers
-                            du
-                            Multimédia et de l’Internet</b>. Cette <b>formation polyvalente</b> nourrit mon envie d’en
-                        apprendre plus sur le développement web, l’audiovisuel et le
-                        graphisme.
-                        Le prochain objectif : <b>approfondir le design UX/UI</b>, ce point où l’art devient vraiment
-                        utile.
-                        <br />
-                        Ma prochaine étape : je vois bien une belle page sur une <b>alternance dans le domaine du
-                            webdesign</b> !
-                        <br /><br />
-                        On en parle autour d’un café ?
-                    </p>
+    <!-- BANDEAU -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee-piste" id="piste">
+            <span>Webdesign</span><span>✺</span><span>UX/UI</span><span>✺</span><span>Identité
+                visuelle</span><span>✺</span><span>Communication</span><span>✺</span>
+        </div>
+    </div>
+
+    <!-- À PROPOS -->
+    <div class="container" id="bio" role="region">
+        <div class="bio-grille">
+            <img alt="Plusieurs polaroids de Morgane Dubois" src="./media/images/photos_aboutme.png" loading="lazy" />
+            <div class="bio-texte">
+                <h2 class="titre-section">À propos de moi</h2>
+                <div class="infos-rapides">
+                    <span class="info">Lannion</span>
+                    <span class="info">BUT MMI</span>
+                    <span class="info">Recherche un stage</span>
                 </div>
+                <p>Moi c’est <b>Morgane</b>, une petite Normande adoptée par la Bretagne.</p>
+                <p>Amatrice de scrapbooking et testeuse de coffee shop, je suis tombée amoureuse de la ville de Rennes
+                    dans laquelle j’ai réalisé une <b>licence d’Arts Plastiques</b>. Entre pratique artistique et cours
+                    d'histoire de l’art, j’ai découvert le code et le webdesign : enfin des <b>domaines qui allient
+                        l’esthétique à l’utile.</b> Adieu les beaux cafés et bonjour la pluie, je débarque à Lannion !
+                </p>
+                <p>Mon carnet de scrapbooking accueille un nouveau chapitre de ma vie : j’intègre le <b>BUT Métiers du
+                        Multimédia et de l’Internet</b>. Cette <b>formation polyvalente</b> nourrit mon envie d’en
+                    apprendre plus sur le développement web, l’audiovisuel et le graphisme. Le prochain objectif :
+                    <b>approfondir le design UX/UI</b>, ce point où l’art devient vraiment utile.
+                </p>
+                <p>Ma prochaine étape : je vois bien une belle page sur un <b>stage dans le domaine du
+                        webdesign ou de la communication</b> !</p>
+                <p class="script">On en parle autour d’un café ?</p>
             </div>
         </div>
     </div>
-    <!-- Formations -->
-    <div class="container my-6 py-6" id="formations" role="region">
-        <h1 class="title is-1 mb-6" id="formations-title">Formations</h1>
-        <section class="block ml-6 mb-6 pt-5">
-            <div class="columns">
-                <div class="column is-narrow">
-                    <i class="fa-solid fa-laptop-code fa-2x"></i>
-                </div>
-                <div class="column">
-                    <h4 class="typo-blanche title is-4 mb-1">Bachelor Universitaire Technologique - Métiers du
-                        Multimédia et
-                        de l'Internet</h4>
-                    <p class="typo-blanche subtitle is-6 mb-1"><em>IUT de Lannion (22) - Université de Rennes</em></p>
-                    <p class="typo-blanche subtitle is-6 mb-4">2025 - aujourd'hui</p>
-                    <p class="pr-6">Communication, marketing, développement web, graphisme, audiovisuel,
-                        gestion de projet, design UX/UI (découverte). <br />
-                        Participation au programme d’entrepreneuriat <em>Fabrik ta Pépite.</em>
-                    </p>
-                </div>
+
+    <!-- FORMATIONS -->
+    <section class="carreaux section-formations" id="formations" role="region">
+        <div class="container">
+            <h2 class="titre-section has-text-centered">Formations</h2>
+            <div class="formations-grille">
+                <article class="formation">
+                    <i class="fa-solid fa-laptop-code fa-2x" aria-hidden="true"></i>
+                    <h3>BUT Métiers du Multimédia et de l'Internet</h3>
+                    <p class="annee script">2025 – aujourd’hui</p>
+                    <p class="lieu">IUT de Lannion (22) – Université de Rennes</p>
+                    <p>Communication, marketing, développement web, graphisme, audiovisuel, gestion de projet, design
+                        UX/UI (découverte). Participation au programme d’entrepreneuriat <em>Fabrik ta Pépite.</em></p>
+                </article>
+                <article class="formation">
+                    <i class="fa-solid fa-palette fa-2x" aria-hidden="true"></i>
+                    <h3>Licence Arts Plastiques</h3>
+                    <p class="annee script">2022 – 2025</p>
+                    <p class="lieu">Université Rennes 2 (35) – mention bien</p>
+                    <p>Pratique artistique, histoire de l’art, esthétique (philosophie de l’art), cours transversaux
+                        (webdesign et programmation HTML/CSS).</p>
+                </article>
+                <article class="formation">
+                    <i class="fa-solid fa-graduation-cap fa-2x" aria-hidden="true"></i>
+                    <h3>Baccalauréat général</h3>
+                    <p class="annee script">2022</p>
+                    <p class="lieu">Lycée Napoléon (61) – mention bien</p>
+                    <p>Spécialités Arts Plastiques et LLCER Anglais (Langues, Littératures et Civilisations étrangères
+                        et régionales).</p>
+                </article>
             </div>
-        </section>
-        <section class="block ml-6 mb-6">
-            <div class="columns">
-                <div class="column is-narrow">
-                    <i class="fa-solid fa-palette fa-2x"></i>
-                </div>
-                <div class="column">
-                    <h4 class="typo-blanche title is-4 mb-1">Licence d'Arts, Lettres, Langues Mention Arts Plastiques
-                        mention
-                        bien</h4>
-                    <p class="typo-blanche subtitle is-6 mb-1"><em>Université Rennes 2 (35)</em></p>
-                    <p class="typo-blanche subtitle is-6 mb-4">2022 - 2025</p>
-                    <p class="pr-6">Pratique artistique, histoire de l’art, esthétique (philosophie de l’art),
-                        cours transversaux (webdesign et programmation HTML/CSS).</p>
-                </div>
+            <div class="has-text-centered mt-6">
+                <a class="btn btn-contour" href="./media/images/CV_vf.pdf" target="_blank">Télécharger mon CV <span
+                        class="icon"><i class="fas fa-download"></i></span></a>
             </div>
-        </section>
-        <section class="block ml-6">
-            <div class="columns">
-                <div class="column is-narrow">
-                    <i class="fa-solid fa-graduation-cap fa-2x"></i>
-                </div>
-                <div class="column">
-                    <h4 class="typo-blanche title is-4 mb-1">Baccalauréat général mention bien</h4>
-                    <p class="typo-blanche subtitle is-6 mb-1"><em>Lycée général et technologique Napoléon (61)</em></p>
-                    <p class="typo-blanche subtitle is-6 mb-4">2022</p>
-                    <p class="pr-6">Spécialités Arts Plastiques et LLCER Anglais
-                        (Langues, Littératures et Civilisations étrangères et régionales)</p>
-                </div>
-            </div>
-        </section>
-    </div>
-    <!-- Projets -->
-    <section aria-labelledby="projets-titre" class="container my-6" id="projets" role="region">
-        <h1 class="title is-1" id="projets-titre">Mes projets</h1>
-        <div aria-label="Filtrer les projets" class="filtres">
-            <button class="filtre actif" data-filtre="tous" type="button">Tous</button>
-            <button class="filtre" data-filtre="design" type="button">Design</button>
-            <button class="filtre" data-filtre="web" type="button">Développement web</button>
-            <button class="filtre" data-filtre="comm" type="button">Communication</button>
-            <button class="filtre" data-filtre="autre" type="button">Autre</button>
-        </div>
-        <div class="cards">
-            <a aria-label="Ouvrir le projet : Infographie Fête de la Science" class="card-projet js-modal-trigger"
-                data-categorie="design" data-target="modal-science" href="#modal-science">
-                <div class="card-projet__visuel">
-                    <img alt="Projet 1 : infographie scientifique" class="card-projet__fond"
-                        src="./media/images/Infographie_science.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Infographie Fête de la Science</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Projet d’application Web de gestion de collection Pokémon"
-                class="card-projet js-modal-trigger" data-categorie="web design" data-target="modal-pokemon"
-                href="#modal-pokemon">
-                <div class="card-projet__visuel">
-                    <img alt="Projet 1 : site de gestion de collection Pokémon" class="card-projet__fond"
-                        src="./media/images/Projet1_pokemon.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Projet d’application Web de gestion de collection Pokémon</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Proposition d’affiche pour le festival étudiant MMI À l’West Fest"
-                class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-festival"
-                href="#modal-festival">
-                <div class="card-projet__visuel">
-                    <img alt="Projet 2 : Proposition d’affiche pour le festival étudiant MMI À l’West Fest"
-                        class="card-projet__fond" src="media/images/Projet2_mockup_ALF.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Proposition d’affiche pour le festival étudiant MMI À l’West Fest</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Infographie sur l’espace forestier du Domaine de la Roche-Jagu"
-                class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-infographie"
-                href="#modal-infographie">
-                <div class="card-projet__visuel">
-                    <img alt="Mockup print extérieur de l'infographie réalisée pour le Domaine de la Roche-Jagu"
-                        class="card-projet__fond" src="./media/images/Projet3_Infographie.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Infographie sur l’espace forestier du Domaine de la Roche-Jagu</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Politique hasardeuse" class="card-projet js-modal-trigger"
-                data-categorie="design" data-target="modal-photoshop" href="#modal-photoshop">
-                <div class="card-projet__visuel">
-                    <img alt="Projet 4 de prise en main de Photoshop ayant pour titre Politique hasardeuse"
-                        class="card-projet__fond" src="./media/images/Projet4_Photoshop.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Politique hasardeuse</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Portrait de Pomme" class="card-projet js-modal-trigger"
-                data-categorie="design" data-target="modal-illustrator" href="#modal-illustrator">
-                <div class="card-projet__visuel">
-                    <img alt="Projet 5 de prise en main d'Illustrator" class="card-projet__fond"
-                        src="./media/images/Projet5_Illustrator.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Portrait de Pomme</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Cahier des charges" class="card-projet js-modal-trigger"
-                data-categorie="autre" data-target="modal-cahier" href="#modal-cahier">
-                <div class="card-projet__visuel">
-                    <img alt="Projet 6 de gestion de projet : cahier des charges" class="card-projet__fond"
-                        src="./media/images/Projet6_CahierDesCharges.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Cahier des charges</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Carnet de scrapbooking" class="card-projet js-modal-trigger"
-                data-categorie="design" data-categorie="autre" data-target="modal-carnet" href="#modal-carnet">
-                <div class="card-projet__visuel">
-                    <img alt="Carnet de scrapbooking ouvert" class="card-projet__fond"
-                        src="./media/images/ProjetPerso1.jpg" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Carnet de scrapbooking</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Article WordPress" class="card-projet js-modal-trigger"
-                data-categorie="comm" data-target="modal-wordpress" href="#modal-wordpress">
-                <div class="card-projet__visuel">
-                    <img alt="Article WordPress « La Normandie : comment voyager sans exploser ton budget » sur le média NextStop"
-                        class="card-projet__fond" src="./media/images/article.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Article WordPress</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Carte de vœux Trégor-Cinéma" class="card-projet js-modal-trigger"
-                data-categorie="design comm" data-target="modal-cinema" href="#modal-cinema">
-                <div class="card-projet__visuel">
-                    <img alt="Maquette en carton d’un cinéma miniature avec le message « Meilleurs vœux » suspendu à l’écran"
-                        class="card-projet__fond" src="./media/images/cinema.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Carte de vœux Trégor-Cinéma</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Dépliant de présentation du BUT MMI" class="card-projet js-modal-trigger"
-                data-categorie="design comm" data-target="modal-depliant" href="#modal-depliant">
-                <div class="card-projet__visuel">
-                    <img alt="Dépliant de présentation du BUT MMI de l’IUT de Lannion, recto" class="card-projet__fond"
-                        src="./media/images/depliant_recto.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Dépliant de présentation du BUT MMI</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Identité graphique d’un site de location sportive"
-                class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-locfit"
-                href="#modal-locfit">
-                <div class="card-projet__visuel">
-                    <img alt="Planche d’identité graphique de la marque LocFit : logo, palette de couleurs et typographies"
-                        class="card-projet__fond" src="./media/images/identite_locfit.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Identité graphique d’un site de location sportive</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Site de location sportive : wireframes, mockups interactifs et développement"
-                class="card-projet js-modal-trigger" data-categorie="design web" data-target="modal-locfit-dev"
-                href="#modal-locfit-dev">
-                <div class="card-projet__visuel">
-                    <img alt="Wireframes et mockups desktop et mobile du site de location sportive LocFit"
-                        class="card-projet__fond" src="./media/images/developpement_locfit.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Site de location sportive : wireframes, mockups interactifs et
-                        développement</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Poster sur le PEZH, monnaie locale du Trégor"
-                class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-pehz"
-                href="#modal-pehz">
-                <div class="card-projet__visuel">
-                    <img alt="Poster de présentation du PEZH, monnaie locale du Trégor et du Goëlo"
-                        class="card-projet__fond" src="./media/images/pehz.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Poster sur le PEZH, monnaie locale du Trégor</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Campagne de communication pour Krema" class="card-projet js-modal-trigger"
-                data-categorie="comm design" data-target="modal-krema" href="#modal-krema">
-                <div class="card-projet__visuel">
-                    <img alt="Croquis d’un distributeur géant de bonbons avec le hashtag #TrouveTonKrema"
-                        class="card-projet__fond" src="./media/images/krema1.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Campagne de communication pour Krema</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-            <a aria-label="Ouvrir le projet : Création d’un site e-commerce de confiseries"
-                class="card-projet js-modal-trigger" data-categorie="web" data-target="modal-confiz"
-                href="#modal-confiz">
-                <div class="card-projet__visuel">
-                    <img alt="Maquettes du site e-commerce de confiseries Confiz : accueil, catalogue et page produit"
-                        class="card-projet__fond" src="./media/images/confiz.png" />
-                </div>
-                <div class="card-projet__texte">
-                    <h3 class="card-projet__nom">Création d’un site e-commerce de confiseries</h3>
-                    <span class="card-projet__bouton">Voir le projet</span>
-                </div>
-            </a>
-        </div>
-        <div class="voir-plus">
-            <button class="bouton-voir-plus" id="voir-plus" type="button">Voir plus</button>
-            <button class="bouton-voir-plus" hidden="" id="voir-moins" type="button">Voir moins</button>
         </div>
     </section>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const cards = Array.from(document.querySelectorAll('.card-projet'));
-            const filtres = document.querySelectorAll('.filtre');
-            const voirPlus = document.getElementById('voir-plus');
-            const voirMoins = document.getElementById('voir-moins');
-            const nombreInitial = 6;
-            let filtreActif = 'tous';
-            let afficherTout = false;
 
-            function actualiserProjets() {
-                const cartesFiltrees = cards.filter(card => {
-                    const categories = card.dataset.categorie.split(' ');
-                    return filtreActif === 'tous' || categories.includes(filtreActif);
-                });
-
-                cards.forEach(card => card.hidden = true);
-
-                cartesFiltrees.forEach((card, index) => {
-                    card.hidden = !afficherTout && index >= nombreInitial;
-                });
-
-                const doitAfficherBoutons = cartesFiltrees.length > nombreInitial;
-                voirPlus.hidden = !doitAfficherBoutons || afficherTout;
-                voirMoins.hidden = !doitAfficherBoutons || !afficherTout;
-            }
-
-            filtres.forEach(bouton => {
-                bouton.addEventListener('click', () => {
-                    filtreActif = bouton.dataset.filtre;
-                    afficherTout = false;
-                    filtres.forEach(element => element.classList.remove('actif'));
-                    bouton.classList.add('actif');
-                    actualiserProjets();
-                });
-            });
-
-            voirPlus.addEventListener('click', () => {
-                afficherTout = true;
-                actualiserProjets();
-            });
-
-            voirMoins.addEventListener('click', () => {
-                afficherTout = false;
-                actualiserProjets();
-                document.getElementById('projets').scrollIntoView({ behavior: 'smooth' });
-            });
-
-            // Ouverture des fenêtres de projet
-            document.querySelectorAll('.js-modal-trigger').forEach(trigger => {
-                trigger.addEventListener('click', event => {
-                    event.preventDefault();
-                    const modal = document.getElementById(trigger.dataset.target);
-                    if (modal) {
-                        modal.classList.add('is-active');
-                        document.documentElement.classList.add('is-clipped');
-                    }
-                });
-            });
-
-            // Fermeture des fenêtres de projet
-            document.querySelectorAll('.modal-background, .modal-close, .modal-card-head .delete, .modal-card-foot .button, .modal-close-btn').forEach(bouton => {
-                bouton.addEventListener('click', () => {
-                    const modal = bouton.closest('.modal');
-                    if (modal) {
-                        modal.classList.remove('is-active');
-                        if (!document.querySelector('.modal.is-active')) {
-                            document.documentElement.classList.remove('is-clipped');
-                        }
-                    }
-                });
-            });
-
-            document.addEventListener('keydown', event => {
-                if (event.key === 'Escape') {
-                    document.querySelectorAll('.modal.is-active').forEach(modal => modal.classList.remove('is-active'));
-                    document.documentElement.classList.remove('is-clipped');
-                }
-            });
-
-            actualiserProjets();
-        });
-    </script>
-    <!-- Compétences -->
-    <div class="container" id="competences" role="region">
-        <h1 class="title is-1">Compétences</h1>
-        <section class="section">
-            <div class="container mb-6">
-                <div class="columns is-half is-flex-wrap-wrap is-centered is-8">
-                    <div class="column is-one-third">
-                        <div class="competences-content box content">
-                            <div class="icon-text">
-                                <span class="icon mr-3">
-                                    <i class="fa-regular fa-object-ungroup fas fa-lg"></i>
-                                </span>
-                                <span class="domaines-competences title is-size-4">Design UX/UI</span>
-                            </div>
-                            <div class="fixed-grid has-3-cols">
-                                <div class="grid mt-5">
-                                    <ul class="cell is-col-span-2">
-                                        <li>Conception de maquettes et prototypes interactif.</li>
-                                        <li>Réalisation de wireframes.</li>
-                                        <li>Réalisation de veilles graphiques (moodboards/planche graphique).
-                                        </li>
-                                    </ul>
-                                    <div
-                                        class="cell is-flex is-flex-direction-column is-justify-content-center is-align-items-center">
-                                        <figure class="image is-32x32 mb-5 mt-4 pb-6">
-                                            <img alt="Logo Figma" src="./style/assets/ui/icon-figma.svg" />
-                                        </figure>
-                                        <figure class="image is-32x32 mb-5">
-                                            <img alt="Logo Pinterest" src="./style/assets/ui/icon-pinterest.svg" />
-                                        </figure>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="column is-one-third">
-                        <div class="competences-content box content pb-6">
-                            <div class="icon-text">
-                                <span class="icon mr-3">
-                                    <i class="fa-solid fa-code fas fa-lg"></i>
-                                </span>
-                                <span class="domaines-competences title is-size-4">Développement web</span>
-                            </div>
-                            <div class="fixed-grid has-3-cols">
-                                <div class="grid mt-5">
-                                    <ul class="cell is-col-span-2">
-                                        <li>Maîtrise du langage HTML/CSS.</li>
-                                        <li>Maîtrise du framework Bulma.</li>
-                                    </ul>
-                                    <div
-                                        class="cell is-flex is-flex-direction-column is-justify-content-center is-align-items-center">
-                                        <figure class="image is-32x32 mb-5">
-                                            <img alt="Logo VS Code" src="./style/assets/ui/icon_VSCode.svg" />
-                                        </figure>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="columns is-half is-flex-wrap-wrap is-centered is-8">
-                    <div class="column is-one-third">
-                        <div class="competences-content box content">
-                            <div class="icon-text">
-                                <span class="icon mr-3">
-                                    <i class="fa-solid fa-paintbrush fas fa-lg"></i>
-                                </span>
-                                <span class="domaines-competences title is-size-4">Production graphique</span>
-                            </div>
-                            <div class="fixed-grid has-3-cols">
-                                <div class="grid mt-5">
-                                    <ul class="cell is-col-span-2">
-                                        <li>Réalisation d’affiche.</li>
-                                        <li>Réalisation d’infographie.</li>
-                                        <li>Montage vidéo.</li>
-                                    </ul>
-                                    <div
-                                        class="cell is-flex is-flex-direction-column is-justify-content-center is-align-items-center">
-                                        <figure class="image is-32x32 mb-3">
-                                            <img alt="Logo Illustrator" src="./style/assets/ui/icon_Illustrator.svg" />
-                                        </figure>
-                                        <figure class="image is-32x32 mb-3">
-                                            <img alt="Logo Photoshop" src="./style/assets/ui/icon_Photoshop.svg" />
-                                        </figure>
-                                        <figure class="image is-48x48 mb-3">
-                                            <img alt="Logo DaVinci Resolve"
-                                                src="./style/assets/ui/icon-DaVinciResolve.svg" />
-                                        </figure>
-                                        <figure class="image is-48x48">
-                                            <img alt="Logo Canva" src="./style/assets/ui/icon-canva.png" />
-                                        </figure>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="column is-one-third">
-                        <div class="competences-content box content">
-                            <div class="icon-text">
-                                <span class="icon mr-3">
-                                    <i class="fa-regular fa-file-lines fas fa-lg"></i>
-                                </span>
-                                <span class="domaines-competences title is-size-4">Gestion de projet</span>
-                            </div>
-                            <div class="fixed-grid has-3-cols">
-                                <div class="grid mt-5">
-                                    <ul class="cell is-col-span-2">
-                                        <li>Conception de personae.</li>
-                                        <li>Réalisation d’audits (contexte, économique, ergonomique,
-                                            sémiologique).</li>
-                                        <li>Rédaction de cahier des charges.</li>
-                                        <li>Réalisation de benchmark.</li>
-                                    </ul>
-                                    <div
-                                        class="cell is-flex is-flex-direction-column is-justify-content-center is-align-items-center">
-                                        <figure class="image is-32x32 mb-5 mt-4">
-                                            <img alt="Logo Google Doc" src="./style/assets/ui/icon_GoogleDoc.svg" />
-                                        </figure>
-                                        <figure class="image is-48x48 mt-5">
-                                            <img alt="Logo Canva" src="./style/assets/ui/icon-canva.png" />
-                                        </figure>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <!-- PROJETS -->
+    <section aria-labelledby="projets-titre" class="projets-fond" id="projets">
+        <div class="container">
+            <h2 class="titre-section" id="projets-titre">Mes projets</h2>
+            <div aria-label="Filtrer les projets" class="filtres">
+                <button class="filtre actif" data-filtre="tous" type="button">Tous</button>
+                <button class="filtre" data-filtre="design" type="button">Design</button>
+                <button class="filtre" data-filtre="web" type="button">Développement web</button>
+                <button class="filtre" data-filtre="comm" type="button">Communication</button>
+                <button class="filtre" data-filtre="autre" type="button">Autre</button>
             </div>
-        </section>
-    </div>
-    <!-- Footer -->
-    <footer class="footer mt-6 pb-5" id="footer" role="contentinfo">
-        <div class="columns mt-4">
-            <div class="column is-half is-flex is-justify-content-center content ml-6">
-                <div class="content">
-                    <h1 class="title is-1 ml-3" id="contact-title">Contactez-moi !</h1>
-                    <div class="column is-inline-flex ml-6">
-                        <div class="icon-text mr-3">
-                            <span class="icon">
-                                <i class="fa-regular fa-envelope fa fa-2x mr-4"></i>
-                            </span>
-                            <p class="typo-blanche subtitle is-5 pl-2"><em>morganedubois07@gmail.com</em></p>
-                        </div>
-                        <a class="icon-text ml-6" href="https://www.linkedin.com/in/morganedubois" target="_blank">
-                            <span class="icon">
-                                <i class="fa-brands fa-linkedin fa fa-2x mr-4"></i> </span>
-                            <p class="typo-blanche contact subtitle is-5 pl-2"><em>Mon profil LinkedIn</em></p>
-                        </a>
+            <div class="cards">
+                <a aria-label="Ouvrir le projet : Infographie Fête de la Science" class="card-projet js-modal-trigger"
+                    data-categorie="design" data-target="modal-science" href="#modal-science">
+                    <div class="card-projet__visuel">
+                        <img alt="Projet 1 : infographie scientifique" class="card-projet__fond"
+                            src="./media/images/Infographie_science.png" />
                     </div>
-                </div>
-            </div>
-            <div class="column is-one-third is-inline-flex ml-6">
-                <div class="column is-half is-flex">
-                    <ul>
-                        <li><a class="typo-blanche contact" href="#bio">À propos de moi</a></li>
-                        <li><a class="typo-blanche contact" href="#formations">Formations</a></li>
-                        <li><a class="typo-blanche contact" href="#projets">Projets</a></li>
-                        <li><a class="typo-blanche contact" href="#competences">Compétences</a></li>
-                    </ul>
-                </div>
-                <a class="has-content-centered is-flex is-align-items-center" href="#">
-                    <img alt="logo Morgane Dubois" class="logo-footer" src="./style/assets/ui/logo-perso-blanc.svg" />
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Infographie Fête de la Science</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
                 </a>
+                <a aria-label="Ouvrir le projet : Projet d’application Web de gestion de collection Pokémon"
+                    class="card-projet js-modal-trigger" data-categorie="web design" data-target="modal-pokemon"
+                    href="#modal-pokemon">
+                    <div class="card-projet__visuel">
+                        <img alt="Projet 1 : site de gestion de collection Pokémon" class="card-projet__fond"
+                            src="./media/images/Projet1_pokemon.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Projet d’application Web de gestion de collection Pokémon</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Proposition d’affiche pour le festival étudiant MMI À l’West Fest"
+                    class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-festival"
+                    href="#modal-festival">
+                    <div class="card-projet__visuel">
+                        <img alt="Projet 2 : Proposition d’affiche pour le festival étudiant MMI À l’West Fest"
+                            class="card-projet__fond" src="media/images/Projet2_mockup_ALF.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Proposition d’affiche pour le festival étudiant MMI À l’West Fest
+                        </h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Infographie sur l’espace forestier du Domaine de la Roche-Jagu"
+                    class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-infographie"
+                    href="#modal-infographie">
+                    <div class="card-projet__visuel">
+                        <img alt="Mockup print extérieur de l'infographie réalisée pour le Domaine de la Roche-Jagu"
+                            class="card-projet__fond" src="./media/images/Projet3_Infographie.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Infographie sur l’espace forestier du Domaine de la Roche-Jagu</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Politique hasardeuse" class="card-projet js-modal-trigger"
+                    data-categorie="design" data-target="modal-photoshop" href="#modal-photoshop">
+                    <div class="card-projet__visuel">
+                        <img alt="Projet 4 de prise en main de Photoshop ayant pour titre Politique hasardeuse"
+                            class="card-projet__fond" src="./media/images/Projet4_Photoshop.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Politique hasardeuse</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Portrait de Pomme" class="card-projet js-modal-trigger"
+                    data-categorie="design" data-target="modal-illustrator" href="#modal-illustrator">
+                    <div class="card-projet__visuel">
+                        <img alt="Projet 5 de prise en main d'Illustrator" class="card-projet__fond"
+                            src="./media/images/Projet5_Illustrator.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Portrait de Pomme</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Cahier des charges" class="card-projet js-modal-trigger"
+                    data-categorie="autre" data-target="modal-cahier" href="#modal-cahier">
+                    <div class="card-projet__visuel">
+                        <img alt="Projet 6 de gestion de projet : cahier des charges" class="card-projet__fond"
+                            src="./media/images/Projet6_CahierDesCharges.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Cahier des charges</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Carnet de scrapbooking" class="card-projet js-modal-trigger"
+                    data-categorie="design autre" data-target="modal-carnet" href="#modal-carnet">
+                    <div class="card-projet__visuel">
+                        <img alt="Carnet de scrapbooking ouvert" class="card-projet__fond"
+                            src="./media/images/ProjetPerso1.jpg" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Carnet de scrapbooking</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Article WordPress" class="card-projet js-modal-trigger"
+                    data-categorie="comm" data-target="modal-wordpress" href="#modal-wordpress">
+                    <div class="card-projet__visuel">
+                        <img alt="Article WordPress « La Normandie : comment voyager sans exploser ton budget » sur le média NextStop"
+                            class="card-projet__fond" src="./media/images/article.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Article WordPress</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Carte de vœux Trégor-Cinéma" class="card-projet js-modal-trigger"
+                    data-categorie="design comm" data-target="modal-cinema" href="#modal-cinema">
+                    <div class="card-projet__visuel">
+                        <img alt="Maquette en carton d’un cinéma miniature avec le message « Meilleurs vœux » suspendu à l’écran"
+                            class="card-projet__fond" src="./media/images/cinema.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Carte de vœux Trégor-Cinéma</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Dépliant de présentation du BUT MMI"
+                    class="card-projet js-modal-trigger" data-categorie="design comm" data-target="modal-depliant"
+                    href="#modal-depliant">
+                    <div class="card-projet__visuel">
+                        <img alt="Dépliant de présentation du BUT MMI de l’IUT de Lannion, recto"
+                            class="card-projet__fond" src="./media/images/depliant_recto.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Dépliant de présentation du BUT MMI</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Identité graphique d’un site de location sportive"
+                    class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-locfit"
+                    href="#modal-locfit">
+                    <div class="card-projet__visuel">
+                        <img alt="Planche d’identité graphique de la marque LocFit : logo, palette de couleurs et typographies"
+                            class="card-projet__fond" src="./media/images/identite_locfit.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Identité graphique d’un site de location sportive</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Site de location sportive : wireframes, mockups interactifs et développement"
+                    class="card-projet js-modal-trigger" data-categorie="design web" data-target="modal-locfit-dev"
+                    href="#modal-locfit-dev">
+                    <div class="card-projet__visuel">
+                        <img alt="Wireframes et mockups desktop et mobile du site de location sportive LocFit"
+                            class="card-projet__fond" src="./media/images/developpement_locfit.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Site de location sportive : wireframes, mockups interactifs et
+                            développement</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Poster sur le PEZH, monnaie locale du Trégor"
+                    class="card-projet js-modal-trigger" data-categorie="design" data-target="modal-pehz"
+                    href="#modal-pehz">
+                    <div class="card-projet__visuel">
+                        <img alt="Poster de présentation du PEZH, monnaie locale du Trégor et du Goëlo"
+                            class="card-projet__fond" src="./media/images/pehz.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Poster sur le PEZH, monnaie locale du Trégor</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Campagne de communication pour Krema"
+                    class="card-projet js-modal-trigger" data-categorie="comm design" data-target="modal-krema"
+                    href="#modal-krema">
+                    <div class="card-projet__visuel">
+                        <img alt="Croquis d’un distributeur géant de bonbons avec le hashtag #TrouveTonKrema"
+                            class="card-projet__fond" src="./media/images/krema1.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Campagne de communication pour Krema</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+                <a aria-label="Ouvrir le projet : Création d’un site e-commerce de confiseries"
+                    class="card-projet js-modal-trigger" data-categorie="web" data-target="modal-confiz"
+                    href="#modal-confiz">
+                    <div class="card-projet__visuel">
+                        <img alt="Maquettes du site e-commerce de confiseries Confiz : accueil, catalogue et page produit"
+                            class="card-projet__fond" src="./media/images/confiz.png" />
+                    </div>
+                    <div class="card-projet__texte">
+                        <h3 class="card-projet__nom">Création d’un site e-commerce de confiseries</h3>
+                        <span class="card-projet__bouton">Voir le projet</span>
+                    </div>
+                </a>
+
+
+            </div>
+            <div class="voir-plus">
+                <button class="bouton-voir-plus" id="voir-plus" type="button">Voir plus</button>
+                <button class="bouton-voir-plus" hidden id="voir-moins" type="button">Voir moins</button>
             </div>
         </div>
-        <p class="is-size-7 has-text-centered mt-6">
-            Site réalisé par Morgane Dubois | 2026
-        </p>
+    </section>
+
+
+
+    <!-- COMPÉTENCES -->
+    <div class="container" id="competences" role="region">
+        <h2 class="titre-section">Compétences</h2>
+        <div class="grille-competences">
+            <div class="competence">
+                <h3><i class="fa-regular fa-object-ungroup"></i> Design UX/UI</h3>
+                <ul>
+                    <li>Conception de maquettes et prototypes interactifs.</li>
+                    <li>Réalisation de wireframes.</li>
+                    <li>Réalisation de veilles graphiques (moodboards, planches graphiques).</li>
+                </ul>
+                <div class="outils">
+                    <img alt="Logo Figma" src="./style/assets/ui/icon-figma.svg" />
+                    <img alt="Logo Pinterest" src="./style/assets/ui/icon-pinterest.svg" />
+                </div>
+            </div>
+            <div class="competence">
+                <h3><i class="fa-solid fa-code"></i> Développement web</h3>
+                <ul>
+                    <li>Maîtrise du langage HTML/CSS.</li>
+                    <li>Maîtrise du framework Bulma.</li>
+                </ul>
+                <div class="outils">
+                    <img alt="Logo VS Code" src="./style/assets/ui/icon-vscode.svg" />
+                </div>
+            </div>
+            <div class="competence">
+                <h3><i class="fa-solid fa-paintbrush"></i> Production graphique</h3>
+                <ul>
+                    <li>Réalisation d’affiches.</li>
+                    <li>Réalisation d’infographies.</li>
+                    <li>Montage vidéo.</li>
+                </ul>
+                <div class="outils">
+                    <img alt="Logo Illustrator" src="./style/assets/ui/icon_Illustrator.svg" />
+                    <img alt="Logo Photoshop" src="./style/assets/ui/icon_Photoshop.svg" />
+                    <img alt="Logo DaVinci Resolve" src="./style/assets/ui/icon-DaVinciResolve.svg" />
+                    <img alt="Logo Canva" src="./style/assets/ui/icon-canva.png" />
+                </div>
+            </div>
+            <div class="competence">
+                <h3><i class="fa-regular fa-file-lines"></i> Gestion de projet</h3>
+                <ul>
+                    <li>Conception de personae.</li>
+                    <li>Réalisation d’audits (contexte, économique, ergonomique, sémiologique).</li>
+                    <li>Rédaction de cahier des charges.</li>
+                    <li>Réalisation de benchmark.</li>
+                </ul>
+                <div class="outils">
+                    <img alt="Logo Google Docs" src="./style/assets/ui/icon_GoogleDoc.svg" />
+                    <img alt="Logo Canva" src="./style/assets/ui/icon-canva.png" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="footer-grille">
+            <div class="footer-contacts">
+                <h2>Contactez-moi !</h2>
+                <p><i class="fa-regular fa-envelope fa-lg"></i> <a
+                        href="mailto:morganedubois07@gmail.com">morganedubois07@gmail.com</a></p>
+                <p><i class="fa-brands fa-linkedin fa-lg"></i> <a href="https://www.linkedin.com/in/morganedubois"
+                        target="_blank" rel="noopener">Mon profil LinkedIn</a></p>
+            </div>
+            <ul class="footer-nav">
+                <li><a href="#bio">À propos de moi</a></li>
+                <li><a href="#formations">Formations</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+            </ul>
+        </div>
+        <p class="footer-copy">Site réalisé par Morgane Dubois | 2026</p>
     </footer>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
 
-            // Get all "navbar-burger" elements
-            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
-
-            // Add a click event on each of them
-            $navbarBurgers.forEach(el => {
-                el.addEventListener('click', () => {
-
-                    // Get the target from the "data-target" attribute
-                    const target = el.dataset.target;
-                    const $target = document.getElementById(target);
-
-                    // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
-                    el.classList.toggle('is-active');
-                    $target.classList.toggle('is-active');
-
-                });
-            });
-
-        });
-    </script>
     <!-- MODAL POUR LES PROJETS-->
     <div aria-labelledby="modal-title-science" aria-modal="true" class="modal" id="modal-science" role="dialog">
         <div class="modal-background"></div>
@@ -826,7 +605,7 @@
                                 </div>
                                 <div class="column is-one-quarter p-1">
                                     <figure class="image is-48x48">
-                                        <img alt="Logo logiciel VS Code" src="./style/assets/ui/icon_VSCode.svg" />
+                                        <img alt="Logo logiciel VS Code" src="./style/assets/ui/icon-vscode.svg" />
                                     </figure>
                                 </div>
                             </div>
@@ -1826,23 +1605,25 @@
                                 </div>
                                 <div class="column is-one-quarter p-1">
                                     <figure class="image is-48x48">
-                                        <img alt="Logo logiciel VS Code" src="./style/assets/ui/icon_VScode.svg" />
+                                        <img alt="Logo logiciel VS Code" src="./style/assets/ui/icon-vscode.svg" />
                                     </figure>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    <!-- Compétences -->
+                    <div class="tags are-rounded mb-3 mt-5 is-justify-content-flex-end">
+                        <span class="tag-rond-competence tag is-rounded is-light is-medium">Rigueur</span>
+                        <span class="tag-rond-competence tag is-rounded is-light is-medium">Collaboration</span>
+                        <span class="tag-rond-competence tag is-rounded is-light is-medium">Persévérance</span>
+                    </div>
                 </div>
-                <!-- Compétences -->
-                <div class="tags are-rounded mb-3 mt-5 is-justify-content-flex-end">
-                    <span class="tag-rond-competence tag is-rounded is-light is-medium">Rigueur</span>
-                    <span class="tag-rond-competence tag is-rounded is-light is-medium">Collaboration</span>
-                    <span class="tag-rond-competence tag is-rounded is-light is-medium">Persévérance</span>
-                </div>
+
             </div>
         </div>
+        <button aria-label="close" class="modal-close is-large"></button>
+
     </div>
-    <button aria-label="close" class="modal-close is-large"></button>
     <!-- PROJET 13 : POSTER PEZH -->
     <div aria-labelledby="modal-title-pehz" aria-modal="true" class="modal" id="modal-pehz" role="dialog">
         <div class="modal-background"></div>
@@ -2092,7 +1873,7 @@
                                 </div>
                                 <div class="column is-one-quarter p-1">
                                     <figure class="image is-48x48">
-                                        <img alt="Logo logiciel VS Code" src="./style/assets/ui/icon_VScode.svg" />
+                                        <img alt="Logo logiciel VS Code" src="./style/assets/ui/icon-vscode.svg" />
                                     </figure>
                                 </div>
                             </div>
@@ -2111,6 +1892,86 @@
         <button aria-label="close" class="modal-close is-large"></button>
     </div>
 
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Bandeau : on double le contenu pour une boucle continue
+            const piste = document.getElementById('piste');
+            piste.innerHTML += piste.innerHTML;
+
+            // Navbar : ombre au scroll + burger
+            const nav = document.querySelector('.navbar');
+            addEventListener('scroll', () => nav.classList.toggle('is-scrolled', scrollY > 10), { passive: true });
+            document.querySelectorAll('.navbar-burger').forEach(el => {
+                el.addEventListener('click', () => {
+                    el.classList.toggle('is-active');
+                    document.getElementById(el.dataset.target).classList.toggle('is-active');
+                    el.setAttribute('aria-expanded', el.classList.contains('is-active'));
+                });
+            });
+            document.querySelectorAll('.navbar-menu a').forEach(a => a.addEventListener('click', () => {
+                document.querySelector('.navbar-burger').classList.remove('is-active');
+                document.getElementById('navbar_main').classList.remove('is-active');
+            }));
+
+            // Projets : filtres + voir plus
+            const cards = Array.from(document.querySelectorAll('.card-projet'));
+            const filtres = document.querySelectorAll('.filtre');
+            const voirPlus = document.getElementById('voir-plus');
+            const voirMoins = document.getElementById('voir-moins');
+            const nombreInitial = 6;
+            let filtreActif = 'tous';
+            let afficherTout = false;
+
+            function actualiserProjets() {
+                const cartesFiltrees = cards.filter(card =>
+                    filtreActif === 'tous' || card.dataset.categorie.split(' ').includes(filtreActif));
+                cards.forEach(card => {
+                    const index = cartesFiltrees.indexOf(card);
+                    card.hidden = index === -1 || (!afficherTout && index >= nombreInitial);
+                });
+                const boutons = cartesFiltrees.length > nombreInitial;
+                voirPlus.hidden = !boutons || afficherTout;
+                voirMoins.hidden = !boutons || !afficherTout;
+            }
+
+            filtres.forEach(bouton => bouton.addEventListener('click', () => {
+                filtreActif = bouton.dataset.filtre;
+                afficherTout = false;
+                filtres.forEach(f => f.classList.remove('actif'));
+                bouton.classList.add('actif');
+                actualiserProjets();
+            }));
+            voirPlus.addEventListener('click', () => { afficherTout = true; actualiserProjets(); });
+            voirMoins.addEventListener('click', () => {
+                afficherTout = false; actualiserProjets();
+                document.getElementById('projets').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // Modales
+            let derniereCarte = null;
+            document.querySelectorAll('.js-modal-trigger').forEach(trigger => {
+                trigger.addEventListener('click', event => {
+                    event.preventDefault();
+                    const modal = document.getElementById(trigger.dataset.target);
+                    if (!modal) return;
+                    derniereCarte = trigger;
+                    modal.classList.add('is-active');
+                    document.documentElement.classList.add('is-clipped');
+                    const fermer = modal.querySelector('.modal-close-btn');
+                    if (fermer) fermer.focus();
+                });
+            });
+            function fermerModales() {
+                document.querySelectorAll('.modal.is-active').forEach(m => m.classList.remove('is-active'));
+                document.documentElement.classList.remove('is-clipped');
+                if (derniereCarte) derniereCarte.focus();
+            }
+            document.querySelectorAll('.modal-background, .modal-close, .modal-close-btn').forEach(b => b.addEventListener('click', fermerModales));
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') fermerModales(); });
+
+            actualiserProjets();
+        });
+    </script>
 </body>
 
 </html>
